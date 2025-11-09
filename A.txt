@@ -1,0 +1,5 @@
+install phy 
+run "hello world. phy"
+install pandas 
+rename the excel to CSV
+Upload the CSV files to pandas  
